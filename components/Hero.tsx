@@ -12,15 +12,12 @@ export default function Hero() {
             <div className="absolute bottom-0 left-0 -ml-20 -mb-20 w-80 h-80 rounded-full bg-orange-300 opacity-20 blur-3xl"></div>
 
             <div className="relative z-10 container mx-auto text-center max-w-4xl">
-                <div className="inline-block mb-4 px-4 py-1.5 rounded-full bg-white/20 backdrop-blur-md border border-white/30 text-sm font-medium animate-fade-in-up">
-                    WebGIS Kelurahan Rowosari
-                </div>
 
-                <h1 className="text-5xl md:text-7xl font-bold mb-6 tracking-tight leading-tight drop-shadow-sm">
-                    Map It. Fix It. <br />
-                    <span className="text-orange-100">Grow Strong.</span>
+
+                <h1 className="text-4xl md:text-6xl font-bold mb-6 leading-tight">
+                    <span className="block text-orange-200">Selamat Datang di Portal</span>
+                    Kelurahan Rowosari
                 </h1>
-
                 <p className="text-xl md:text-2xl mb-10 text-orange-50 font-light max-w-2xl mx-auto">
                     “Lihat. Pahami. Bertindak — Pemetaan Stunting dan Infrastruktur untuk masa depan sehat di Rowosari.”
                 </p>

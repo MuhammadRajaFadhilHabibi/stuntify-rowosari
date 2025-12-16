@@ -5,8 +5,8 @@ import "./globals.css";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Stuntify | WebGIS",
-  description: "Pemetaan Stunting dan Informasi Kesehatan Kelurahan Rowosari",
+  title: "Stuntify",
+  description: "Sistem Informasi Geografis Stunting Kelurahan Rowosari",
 };
 
 import Navbar from "@/components/Navbar";

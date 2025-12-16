@@ -47,7 +47,7 @@ export default function SingleMapViewer({ title, description, imageSrc }: Single
 
                 {/* Footer Note */}
                 <div className="text-center mt-12 text-gray-500 text-sm">
-                    © 2025 Stuntify. Kelompok 2-Kelurahan Rowosari - Kecamatan Tembalang
+                    © 2025 Stuntify. Kelompok 1 - Kelurahan Rowosari - Kecamatan Tembalang
                 </div>
             </div>
         </div>

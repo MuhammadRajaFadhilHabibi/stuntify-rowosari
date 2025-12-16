@@ -13,10 +13,10 @@ export default function AboutSection() {
 
                             <div className="space-y-6 text-gray-600 text-lg leading-relaxed text-justify">
                                 <p>
-                                    Di Kelurahan Rowosari di Kecamatan Tembalang, Kota Semarang, merupakan wilayah dengan perkembangan permukiman yang pesat namun masih menghadapi tantangan kesehatan masyarakat, terutama tingginya prevalensi stunting pada balita. Kondisi ini dipengaruhi oleh faktor kesehatan ibu selama kehamilan seperti rendahnya IMT, LILA, dan kadar hemoglobin, akses pelayanan kesehatan yang belum merata, serta sanitasi dan pengelolaan lingkungan yang masih perlu ditingkatkan.
+                                    Kelurahan Rowosari, Kecamatan Tembalang, Kota Semarang merupakan wilayah perkotaan yang mengalami perkembangan permukiman cukup pesat, namun masih dihadapkan pada permasalahan kesehatan masyarakat, khususnya stunting pada balita. Permasalahan ini tidak berdiri sendiri, melainkan berkaitan erat dengan kondisi kesehatan ibu dan anak, akses terhadap pelayanan kesehatan, kualitas lingkungan permukiman, serta ketersediaan layanan dasar warga. Faktor-faktor tersebut saling berinteraksi dan membentuk tingkat risiko stunting yang berbeda antarwilayah, sehingga memerlukan pemahaman yang komprehensif dan berbasis kondisi lokal.
                                 </p>
                                 <p>
-                                    Selain itu, aspek sosial ekonomi seperti tingkat pendidikan ibu dan kemampuan keluarga dalam memenuhi gizi juga turut memengaruhi kondisi tersebut. Situasi ini menunjukkan bahwa upaya penanganan stunting di Rowosari memiliki relevansi kuat dengan pencapaian tujuan Sustainable Development Goals (SDGs) poin ke-3, yaitu Good Health and Well-Being, sehingga diperlukan intervensi berbasis wilayah yang terarah untuk meningkatkan kesehatan ibu dan anak, memperbaiki sanitasi, serta memperkuat edukasi dan pemberdayaan masyarakat.
+                                    Berdasarkan kajian dan pemetaan spasial yang dilakukan, stunting di Rowosari menunjukkan pola distribusi yang dipengaruhi oleh status gizi ibu hamil, kondisi pertumbuhan balita, serta kualitas lingkungan dan sanitasi permukiman. Analisis ini menegaskan pentingnya pendekatan berbasis wilayah dalam upaya penanganan stunting, agar intervensi dapat lebih tepat sasaran dan berkelanjutan. Oleh karena itu, pemetaan risiko stunting di Kelurahan Rowosari menjadi dasar penting dalam mendukung perencanaan program kesehatan ibu dan anak, perbaikan lingkungan, serta pencapaian tujuan pembangunan berkelanjutan, khususnya pada aspek kehidupan sehat dan sejahtera.
                                 </p>
                             </div>
                         </div>
@@ -95,8 +95,7 @@ export default function AboutSection() {
                                             berbasis sungai dan perbukitan yang sedang dikembangkan oleh Pokdarwis setempat.
                                         </p>
                                         <p>
-                                            Visi kami adalah mewujudkan Rowosari yang <span className="font-bold text-gray-800">MAJU (Mandiri, Aman, Jujur, Unggul)</span>
-                                            dengan pelayanan publik berbasis digital untuk mempermudah administrasi warga.
+                                            Visi kami adalah mewujudkan Rowosari yang <span className="font-bold text-gray-800">MAJU (Mandiri, Aman, Jujur, Unggul)</span> dengan pelayanan publik berbasis digital untuk mempermudah administrasi warga.
                                         </p>
                                     </div>
                                 </div>
